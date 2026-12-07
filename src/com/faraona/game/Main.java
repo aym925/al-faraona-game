@@ -210,7 +210,7 @@ public class Main extends Activity {
                 paint.setColor(Color.parseColor("#2F4F4F"));
             }
 
-            paint.setColor(Color.GOLD);
+            paint.setColor(Color.rgb(255, 215, 0));
             for (Ankh a : ankhs) {
                 canvas.drawRect(a.x, a.y, a.x + a.w, a.y + a.h, paint);
             }
