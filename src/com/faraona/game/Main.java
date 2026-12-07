@@ -181,34 +181,27 @@ public class Main extends Activity {
         public void draw(Canvas canvas) {
             if (canvas == null) return;
 
-            // صحراء
             canvas.drawColor(Color.parseColor("#F4E4BC"));
 
-            // سماء
             paint.setColor(Color.parseColor("#87CEEB"));
             canvas.drawRect(0, 0, screenW, screenH / 2, paint);
 
-            // شمس
             paint.setColor(Color.YELLOW);
             canvas.drawCircle(screenW - 120, 120, 50, paint);
 
-            // أرض
             paint.setColor(Color.parseColor("#CD853F"));
             canvas.drawRect(0, screenH - 180, screenW, screenH, paint);
 
-            // أهرامات خلفية
             paint.setColor(Color.parseColor("#DEB887"));
             canvas.drawRect(0, screenH - 260, screenW / 3, screenH - 180, paint);
             canvas.drawRect(screenW / 3, screenH - 220, 2 * screenW / 3, screenH - 180, paint);
             canvas.drawRect(2 * screenW / 3, screenH - 280, screenW, screenH - 180, paint);
 
-            // الفرعون
             paint.setColor(Color.parseColor("#8B4513"));
             canvas.drawRect(pharaoh.x, pharaoh.y, pharaoh.x + pharaoh.w, pharaoh.y + pharaoh.h, paint);
             paint.setColor(Color.BLACK);
             canvas.drawRect(pharaoh.x + 30, pharaoh.y + 30, pharaoh.x + 50, pharaoh.y + 50, paint);
 
-            // العقبات (عقارب)
             paint.setColor(Color.parseColor("#2F4F4F"));
             for (Obstacle o : obstacles) {
                 canvas.drawRect(o.x, o.y, o.x + o.w, o.y + o.h, paint);
@@ -217,13 +210,11 @@ public class Main extends Activity {
                 paint.setColor(Color.parseColor("#2F4F4F"));
             }
 
-            // عنخ (نقاط)
             paint.setColor(Color.GOLD);
             for (Ankh a : ankhs) {
                 canvas.drawRect(a.x, a.y, a.x + a.w, a.y + a.h, paint);
             }
 
-            // النقاط
             paint.setColor(Color.BLACK);
             paint.setTextSize(45);
             canvas.drawText("الفراعنة - النقاط: " + score, 20, 70, paint);
